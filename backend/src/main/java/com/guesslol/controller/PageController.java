@@ -36,12 +36,12 @@ public class PageController {
         if (isStarted) {
             return "redirect:/started";
         }
-        return "room";
+        return "index";
     }
 
     @GetMapping("/started")
     public String startedPage() {
-        return "started";
+        return "index";
     }
 
 }
