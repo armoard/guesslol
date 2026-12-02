@@ -46,8 +46,16 @@ test('two players complete a round against Spring Boot',async({browser,baseURL},
       await expect(portrait).toHaveCSS('image-rendering','pixelated');
       await expect(page.locator('html')).toHaveAttribute('lang','en');
     }
-    await expect(a.locator('.clueNotes b')).toHaveCount(1);
-    await expect(a.locator('.spells img')).toHaveCount(1);
+    for (const [index, key] of ['Q','W','E','R'].entries()) {
+      for (const page of [a,b]) {
+        const icon = page.getByRole('img', {name: 'Pixelated '+key+' ability'});
+        await expect(icon).toHaveAttribute('data-ready', 'true');
+        await expect(icon).toHaveAttribute('width', '8');
+        await expect(icon).toHaveAttribute('height', '8');
+        await expect(icon).toHaveCSS('image-rendering','pixelated');
+        await expect(page.locator('.spells canvas')).toHaveCount(index+1);
+      }
+    }
     for(let n=1;n<=10;n++){
       await expect(heading).toHaveText('Champion '+n+' of 10');
       await expect(b.locator('.arena h2')).toHaveText('Champion '+n+' of 10');

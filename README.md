@@ -1,6 +1,6 @@
 # GuessLoL
 
-GuessLoL is a multiplayer League of Legends guessing game. Create a room, invite friends, and identify ten champions from their pixelated portraits. Each portrait is drawn at 8 × 8 pixels. Q, W, E and R clues appear five seconds apart. Type a correct guess in the shared chat to earn a point before the 25-second timer expires.
+GuessLoL is a multiplayer League of Legends guessing game. Create a room, invite friends, and identify ten champions from their pixelated portraits. Each portrait and ability icon is drawn at 8 × 8 pixels. The Q, W, E and R icons unlock five seconds apart. Type a correct guess in the shared chat to earn a point before the 25-second timer expires.
 
 ## Project layout
 
