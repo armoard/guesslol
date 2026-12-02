@@ -1,14 +1,14 @@
 # Maven
 target/
-.mvn/
-!.mvn/wrapper/maven-wrapper.jar
+
+
 
 # Build
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-# IDEs y editores
+# IDEs and editors
 .idea/
 *.iml
 *.ipr
@@ -31,12 +31,13 @@ build/
 # Logs
 *.log
 
-# Archivos de sistema operativo
+# Operating system files
 .DS_Store
 Thumbs.db
 
-# Archivos de entorno (en el futuro)
+# Environment files
 .env
 
-# Otros
+# Other
 HELP.md
+/demo/*.webm

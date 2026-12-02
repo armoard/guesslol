@@ -1,0 +1,44 @@
+{
+  "Ashe": {
+    "portrait": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%2312364e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a3eaff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D'%23203f63'%20d%3D'M5%2061Q8%2027%2031%205Q53%2014%2060%2060Z'%2F%3E%3Cpath%20fill%3D'%239bcada'%20d%3D'M16%2035%2030%2017%2048%2032%2041%2050%2031%2056%2021%2048Z'%2F%3E%3Cpath%20fill%3D'%23284c6b'%20d%3D'm12%2037%2016-26%2017%208%209%2018-23-12z'%2F%3E%3Cpath%20stroke%3D'%23f1ffff'%20d%3D'm20%2037%207%201m9%200%207-2'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+    "skills": [
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%2312364e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a3eaff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2048%2047%2013m-15%201%2016-2-2%2016M10%2032q23-1%2024%2023L13%2048z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Empowers basic attacks with a flurry of arrows."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%2312364e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a3eaff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m31%2052-19-32m19%2032%201-40m-1%2040%2021-32M9%2028l2-10%2010%204m5-3%206-9%206%209m5%203%2011-4-2%2011%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Fires arrows in a cone."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%2312364e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a3eaff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2020q15%201%2026%2012%2010-11%2026-12L47%2034l-12%205-3%2011-4-11-12-5z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Sends a hawk to reveal distant terrain."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%2312364e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a3eaff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2055%2045%2019m-9-3%2017-8-6%2020-7-5zM8%2043l12-7m4%2018%206-13%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Launches an ice arrow that stuns its target."
+      }
+    ]
+  },
+  "Lux": {
+    "portrait": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23382640%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffdc81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D'%2372513c'%20d%3D'M6%2061Q6%2034%2014%2017Q29-2%2047%2014Q59%2026%2057%2061Z'%2F%3E%3Cpath%20fill%3D'%23f5ccaa'%20d%3D'M15%2032%2027%2016%2046%2021%2049%2037%2040%2051%2030%2055%2019%2047Z'%2F%3E%3Cpath%20fill%3D'%23ecc56e'%20d%3D'M9%2045Q9%202%2034%208Q56%207%2056%2045L43%2024%2035%2019%2021%2034%2028%2019Z'%2F%3E%3Cpath%20stroke%3D'%23496285'%20d%3D'm19%2037%208%201m9%200%207-2'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+    "skills": [
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23382640%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffdc81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%2239%22%20r%3D%2210%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2223%22%20r%3D%2210%22%2F%3E%3Cpath%20d%3D%22m22%2042%2020-20M9%2055l6-7m35-34%205-6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Fires a bolt of light that roots up to two enemies."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23382640%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffdc81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m10%2051%2036-36m-9-1%208-7%2010%209-8%207zM12%2030l3-8%203%208%206%202-6%203-3%207-3-7-6-3z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Throws a wand that shields allies on both passes."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23382640%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffdc81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2214%22%2F%3E%3Cpath%20d%3D%22M32%205v9m0%2036v9M5%2032h9m36%200h9M12%2012l7%207m26%2026%207%207m0-40-7%207M19%2045l-7%207%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Creates a slowing zone that can be detonated."
+      },
+      {
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23382640%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffdc81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m5%2044%2018-14%204%204L57%207%2039%2035l4%203-34%2015z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "text": "Fires a long-range beam of light."
+      }
+    ]
+  }
+}
